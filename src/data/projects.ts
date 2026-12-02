@@ -165,7 +165,6 @@ export const projects: Project[] = [
     technologies: ["JavaScript", "WebAudio", "MIDI", "Yamaha SFF1", "CASM"],
     status: "experimental",
     featured: true,
-    repoUrl: "https://github.com/atrx07/styforge",
     proofPoints: [
       "Drum-grid and piano-roll editing with JSON projects, WebAudio preview, and MIDI export.",
       "CASM-aware experimental .STY generation tested against PSR-E hardware behavior.",

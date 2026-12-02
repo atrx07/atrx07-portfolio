@@ -3,14 +3,14 @@ import { traelyxSummary } from "./traelyxMetadata";
 
 // Public evidence snapshot; external plans are evidence, never portfolio execution instructions.
 export const traelyxEvidence = {
-  commit: "9508af2d808c3394905fe106ade4755914b900ad",
-  checkedAt: "2026-10-07",
-  url: "https://github.com/atrx07/Traelyx/blob/9508af2d808c3394905fe106ade4755914b900ad/README.md",
+  commit: "7d236b35577247858bf7d1cb6c4cc69bdb5655b5",
+  checkedAt: "2026-12-02",
+  url: "https://github.com/atrx07/Traelyx/blob/7d236b35577247858bf7d1cb6c4cc69bdb5655b5/README.md",
 } as const;
 
 export const traelyxPresentation = {
-  heroSignal: "M6.8 Guardian alerts in progress",
-  checkpoint: "M0–M5 and M6.1–M6.7 complete; M6.8 Guardian alerts in progress.",
+  heroSignal: "M8 hardening in progress — M8.1–M8.7 complete",
+  checkpoint: "M7 engineering wrapped up 2026-11-17; M8.1–M8.7 complete, M8.8 awaits authorization. M6.8 Guardian acceptance still open; distribution held.",
   headline: "THE DRIVE STAYS YOURS.",
   introduction:
     "Record locally. Understand the evidence. Replay offline. Traelyx now carries a drive through an explainable local experience, with sync, social comparisons, and Guardian connections added only by choice.",
@@ -37,7 +37,7 @@ export const traelyxProject = {
   featured: true,
   repoUrl: "https://github.com/atrx07/Traelyx",
   proofPoints: [
-    "M0–M5 and M6.1–M6.7 are complete: accountless recording, deterministic intelligence, offline replay, local data controls, and an optional connected layer are implemented.",
+    "M0–M5, M6.1–M6.7, and the M7 engineering wrap-up (2026-11-17) are complete, and M8 hardening has closed M8.1–M8.7: bounded device matrices and process recovery, a qualified recorder/replay/DB/APK baseline, a privacy/security audit, a database upgrade rehearsal, a failure-UX pass, key custody, and a signed APK build — each passing source CI. M8.8 awaits authorization and main distribution stays held.",
     "The local pipeline preserves raw GNSS/dual-IMU evidence, classifies ten maneuver types, audits integrity, and produces versioned evidence-eligible scores and Drive DNA with typed explanations. Scoring remains an experimental synthetic baseline.",
     "Local history and results support offline route replay at 0.5×/1×/2×, synchronized events, six deterministic commentary tones including Silent, reduced-motion alternatives, reviewed retention, separate private/redacted exports, and confirmation-gated deletion.",
     "Optional Supabase accounts use encrypted sessions and owner-only access. Compact-summary sync, private profile/vehicle updates, mutual friendships, friends-only vehicle-class comparisons, and revocable two-sided Guardian pairing have separate consent boundaries.",
@@ -47,10 +47,11 @@ export const traelyxProject = {
     "Deterministic scoring, confidence thresholds, and Drive DNA policies are governed synthetic baselines, not population calibration, a driver-competence rating, or a safety certification. Local analysis is explicit; recording finalization does not automatically score a trip.",
     "Drive DNA presentation exists, but governed personal-baseline persistence is still pending. Native speed/acceleration/yaw/confidence replay graphs are not exposed. Routes render on an offline local canvas; online basemaps and downloaded regions remain deferred.",
     "Guardian M6.8 is partial. Locked/offline, expiry/revocation, duplicate-delivery, recorder integration, and two-phone gates remain; no scheduler is configured. Synthetic delivery proof is not real-contact alert validation or emergency reliability.",
-    "Physical recording/replay and controlled push checks cover one Android 14 device, not broad OEM reliability or mounted multi-device scoring. ML, model-backed commentary, and public-release hardening remain future M7/M8 work.",
+    "M7.4 export tooling is recorded, but the prescribed int8 artifact failed probability drift and stays rejected; M7.4 numerical acceptance remains blocked with no app integration or promotion.",
+    "Physical recording/replay and controlled push checks cover one Android 14 device, not broad OEM reliability or mounted multi-device scoring. ML and model-backed commentary remain experimental M7 work; public-release hardening is M8 work in progress, with distribution held.",
   ],
   next:
-    "M6.8 Guardian alerts: complete the remaining locked/offline, expiry/revocation, duplicate-delivery, recorder, and two-phone validation gates before broader enablement. M7 ML and M8 public-release hardening remain future work.",
+    "M8.8 signed-distribution authorization; M6.8 physical/vehicle acceptance and M7.4 numerical acceptance remain open. Production sensor inference stays disabled and main distribution held.",
   architecture: [
     {
       id: "evidence",

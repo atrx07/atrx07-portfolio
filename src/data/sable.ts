@@ -2,10 +2,10 @@ import type { Project } from "../types";
 import { sableSummary } from "./sableMetadata";
 
 export const sableEvidence = {
-  commit: "5a727c90131efb0f7f125bc5ad55d45c633a7e44",
-  inspected: "2026-10-11",
-  docsUrl: "https://github.com/atrx07/Sable-AI/blob/5a727c90131efb0f7f125bc5ad55d45c633a7e44/docs/demo.md",
-  architectureUrl: "https://github.com/atrx07/Sable-AI/blob/5a727c90131efb0f7f125bc5ad55d45c633a7e44/docs/architecture.md",
+  commit: "a4faad4bf9697eb86fea7d4a621c53eb158a3fd5",
+  inspected: "2026-12-02",
+  docsUrl: "https://github.com/atrx07/Sable-AI/blob/a4faad4bf9697eb86fea7d4a621c53eb158a3fd5/docs/demo.md",
+  architectureUrl: "https://github.com/atrx07/Sable-AI/blob/a4faad4bf9697eb86fea7d4a621c53eb158a3fd5/docs/architecture.md",
 } as const;
 
 export const sableProject: Project = {
@@ -19,6 +19,7 @@ export const sableProject: Project = {
   featured: true,
   repoUrl: "https://github.com/atrx07/Sable-AI",
   proofPoints: [
+    "Sable 2.0.0 is released — install from PyPI with `pip install sableai`, or from GitHub Releases; shipped with OIDC Trusted Publishing and Sigstore attestations.",
     "The v2 foundation is complete: bounded sequential tools, capability approvals, transactions, context, verification, CLI automation, and evaluation infrastructure.",
     "File-tool edits capture a baseline before mutation; fingerprint-aware undo preserves later user changes as explicit conflicts.",
     "QUICK / AFFECTED / FULL checks distinguish failure, incomplete evidence, and policy blocks. Genuine failures can enter bounded repair; verified auto-commit requires passing checks.",
@@ -26,12 +27,11 @@ export const sableProject: Project = {
     "One-shot automation emits a schema-versioned JSON result and explicit exit codes; bounded session summaries and redacted traces remain local.",
   ],
   constraints: [
-    "Groq is the only production provider. Selected repository context is sent to hosted inference; local-first does not mean offline.",
+    "Groq is the default provider; OpenAI, Anthropic, and DeepSeek support is beta and has not had live paid-API smoke tests. Selected repository context is sent to hosted inference; local-first does not mean offline.",
     "Native and PRoot processes do not provide kernel filesystem or network isolation. Transactions cover Sable file tools, not arbitrary subprocess side effects.",
     "Affected-test selection and integrity checks are heuristics. Scripted evaluations are acceptance fixtures, not live-model reliability benchmarks.",
-    "Version 2.0.0 is available from source; a PyPI publication or public release is not established by the repository documentation.",
   ],
-  next: "Ongoing upgrades are proposed: additional providers and offline inference, richer code context, resumable tasks, and IDE integration. The completed v2 foundation remains available from source.",
+  next: "Ongoing upgrades are proposed: additional providers and offline inference, richer code context, resumable tasks, and IDE integration. The completed v2 foundation is released on PyPI and remains available from source.",
   architecture: [
     { id: "sable-context", label: "Repository context", signal: "light", detail: "Bounded path, Python AST symbol, import, and test-neighbor selection feeds the model. Groq supplies hosted inference; selected context leaves the host." },
     { id: "sable-policy", label: "Runtime authority", signal: "blue", detail: "The model requests an action; the runtime owns budgets, mode ceilings, exact-action capability approvals, workspace checks, and execution." },

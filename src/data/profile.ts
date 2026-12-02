@@ -39,7 +39,7 @@ export const siteMetadata = {
   canonicalUrl: "https://atrx07.pages.dev/",
   socialImagePath: "/atrx-wide.jpg",
   socialImageAlt: "ATRX artwork for Arppith Andrews, engineering student and AI automation builder",
-  lastModified: "2026-10-11",
+  lastModified: "2026-12-02",
 } as const;
 
 export const fieldNotesMetadata = {
@@ -101,6 +101,24 @@ export const experiments: Experiment[] = [
     name: "Call-screening QA",
     detail: "Workflow testing around AI call screening, edge cases, and response quality.",
     kind: "lab note",
+  },
+  {
+    name: "FlowCast",
+    detail: "Reproducible multi-horizon traffic forecasting across a 25-road corridor; v1.0 delivered with 192 automated tests and a ten-page Streamlit dashboard.",
+    kind: "public repository",
+    url: "https://github.com/atrx07/FlowCast",
+  },
+  {
+    name: "Vantara",
+    detail: "Retail customer-intelligence prototype — churn, CLV, next-purchase and segmentation on UCI Online Retail II data, with FastAPI scoring and a Streamlit workspace.",
+    kind: "public repository",
+    url: "https://github.com/atrx07/Vantara-internmo-3",
+  },
+  {
+    name: "apiverdict",
+    detail: "API behaviour toolkit — invariant checks for idempotency, pagination, error shape, auth matrix, rate limits and webhooks; stdlib-only Python, v0.4.2.",
+    kind: "public repository",
+    url: "https://github.com/atrx07/apiverdict",
   },
   {
     name: "Prompt & agent tooling",

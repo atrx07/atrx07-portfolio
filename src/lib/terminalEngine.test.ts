@@ -12,12 +12,12 @@ describe("terminalEngine", () => {
     const project = executeTerminalCommand("project traelyx");
     const now = executeTerminalCommand("now");
 
-    expect(project.lines.join(" ")).toContain("M0–M5 and M6.1–M6.7 are complete");
+    expect(project.lines.join(" ")).toContain("M0–M5, M6.1–M6.7, and the M7 engineering wrap-up (2026-11-17) are complete");
     expect(now.lines[0]).toContain("Traelyx");
-    expect(now.lines.join(" ")).toContain("M6.8 Guardian alerts in progress");
+    expect(now.lines.join(" ")).toContain("M6.8 Guardian acceptance still open");
     expect(now.lines.join(" ")).toContain("experimental synthetic baseline");
-    expect(now.lines.join(" ")).toContain("two-phone validation gates");
-    expect(now.lines.join(" ")).toContain("M7 ML and M8 public-release hardening remain future work");
+    expect(now.lines.join(" ")).toContain("M6.8 physical/vehicle acceptance");
+    expect(now.lines.join(" ")).toContain("M8.8 awaits authorization");
   });
 
   it("returns a useful response for an unknown command", () => {

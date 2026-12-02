@@ -246,7 +246,6 @@ export const homePageMetadata: RouteMetadata = {
         name: "StyleForge Lite",
         description:
           "A mobile-first Yamaha arranger style sketchpad combining browser audio, MIDI, binary formats, and real-hardware testing.",
-        codeRepository: "https://github.com/atrx07/styforge",
         programmingLanguage: ["TypeScript", "JavaScript"],
         creativeWorkStatus: "Experimental",
         author: { "@id": `${siteMetadata.canonicalUrl}#person` },
