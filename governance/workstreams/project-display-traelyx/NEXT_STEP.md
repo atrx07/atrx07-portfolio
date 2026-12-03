@@ -5,7 +5,7 @@
 ## Portfolio handoff — 2026-12-03
 
 - Portfolio pre-refresh baseline: `2898110`; M5/M6.8 showcase display from `f5c68f9` (2026-10-07 refresh).
-- Portfolio refresh source: pending — this handoff is written before the push; the real commit hash is recorded in `STATUS.md` after the push.
+- Portfolio refresh source: `2feb770`, pushed and verified live (see `STATUS.md`).
 - Pinned public Traelyx evidence: `7d236b35577247858bf7d1cb6c4cc69bdb5655b5` (re-verified 2026-12-03; unchanged from the 2026-12-02 data sync).
 - The portfolio now represents M8 in progress (M8.1–M8.7 complete, M8.8 awaiting authorization) with M0–M7 complete and M6.8 Guardian acceptance still open. The change is text-only inside the existing showcase components and their test; no CSS, layout, or component structure changed.
 
