@@ -4,6 +4,15 @@
 
 This file describes the **portfolio's Traelyx representation**. It does not describe work being performed on Traelyx itself.
 
+## Portfolio M8 showcase refresh — 2026-12-03
+
+- The user authorized updating the portfolio's Traelyx showcase visuals from the M5/M6.8 display to the current M8 state.
+- Public Traelyx `main` re-verified 2026-12-03: head `7d236b35577247858bf7d1cb6c4cc69bdb5655b5`, unchanged from the 2026-12-02 data sync. The public README still records M7 wrapped 2026-11-17, M8.1–M8.7 complete, M8.8 awaiting authorization, M6.8 incomplete, distribution held.
+- The portfolio change is text-only inside the existing showcase: the recorder badge now reads M8 IN PROGRESS, the proof ledger shows M8 with "harden / qualify / sign", the chunk strip reads M0–M7 COMPLETE, and the flagship overlay reads M0–M7 / M8.1–M8.7 complete with M8.8 awaiting authorization. No CSS, layout, or component structure changed. The ledger's RULES / CONNECTED / ALERTS rows and SCORING / EXPERIMENTAL remain true as written.
+- Portfolio local verification passed: lint (tsc), 79 unit/component tests, production build (6.08s).
+- Portfolio source commit: pending — recorded here after the push.
+- Live verification: pending — recorded here after the live check.
+
 ## Portfolio connected-experience refresh — 2026-10-07
 
 - The user authorized updating the portfolio to match current public Traelyx evidence.

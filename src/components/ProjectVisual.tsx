@@ -109,7 +109,7 @@ export function ProjectVisual({
               <b>TRAELYX / DRIVE EVIDENCE SYSTEM</b>
             </span>
             <i>
-              <b /> M6.8 IN PROGRESS
+              <b /> M8 IN PROGRESS
             </i>
           </div>
 
@@ -149,14 +149,14 @@ export function ProjectVisual({
                 <div>
                   {Array.from({ length: 12 }, (_, index) => <i key={index} />)}
                 </div>
-                <strong>M0–M5 COMPLETE</strong>
+                <strong>M0–M7 COMPLETE</strong>
               </div>
             </div>
 
             <aside className="traelyx-proof-ledger">
               <span>LOCAL EXPERIENCE</span>
-              <strong>M5</strong>
-              <small>record / analyze / replay</small>
+              <strong>M8</strong>
+              <small>harden / qualify / sign</small>
               <dl>
                 <div><dt>RULES</dt><dd>DETERMINISTIC V1</dd></div>
                 <div><dt>CONNECTED</dt><dd>M6.1–M6.7</dd></div>

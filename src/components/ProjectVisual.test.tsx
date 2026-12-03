@@ -18,11 +18,11 @@ describe("ProjectVisual", () => {
       "calibrated / framed",
     );
     expect(container.querySelectorAll(".traelyx-chunk-strip i")).toHaveLength(12);
-    expect(screen.getByText("M5")).toBeInTheDocument();
-    expect(screen.getByText("record / analyze / replay")).toBeInTheDocument();
+    expect(screen.getByText("M8")).toBeInTheDocument();
+    expect(screen.getByText("harden / qualify / sign")).toBeInTheDocument();
     expect(container.querySelectorAll('.traelyx-lifecycle [data-state="verified"]')).toHaveLength(6);
     expect(container.querySelector('.traelyx-lifecycle [data-state="partial"]')).toHaveTextContent("ALERTS");
-    expect(screen.getByText("M6.8 IN PROGRESS")).toBeInTheDocument();
+    expect(screen.getByText("M8 IN PROGRESS")).toBeInTheDocument();
     expect(screen.getByText("SCORING / EXPERIMENTAL")).toBeInTheDocument();
     expect(container).not.toHaveTextContent("M3.8 FIXTURES");
     expect(container.querySelector('.traelyx-recorder-brand img')).toHaveAttribute(

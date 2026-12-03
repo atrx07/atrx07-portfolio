@@ -58,15 +58,15 @@ Every status/next-step sentence must keep the subject clear:
 
 Avoid subjectless language that sounds like this agent is building Traelyx itself.
 
-## Current verified portfolio content boundary — 2026-10-07
+## Current verified portfolio content boundary — 2026-12-03
 
-Public Traelyx evidence snapshot: `9508af2d808c3394905fe106ade4755914b900ad`.
+Public Traelyx evidence snapshot: `7d236b35577247858bf7d1cb6c4cc69bdb5655b5` (checked 2026-12-02, re-verified 2026-12-03; head unchanged).
 
-- M0–M5 and M6.1–M6.7 complete in the public source.
-- M6.8 partial: first-phone synthetic background/cold-process receipt, notice and tap proof; further
-  receiver, recorder and two-phone gates remain. Hosted delivery is disabled after controlled checks.
+- M0–M5, M6.1–M6.7, and the M7 engineering wrap-up (2026-11-17) complete in the public source.
+- M8 hardening active with M8.1–M8.7 complete; M8.8 awaits authorization and main distribution stays held.
+- M6.8 remains incomplete: Guardian acceptance and physical/vehicle gates still open. Hosted delivery is disabled after controlled checks.
 - Deterministic scores are experimental synthetic baselines; personal-baseline persistence, native
-  replay-channel graphs, online basemaps/downloaded regions, ML and public release remain unavailable/deferred.
+  replay-channel graphs, and online basemaps/downloaded regions remain unavailable/deferred; ML and model-backed commentary remain experimental M7 work.
 - The portfolio preserves separate consent for connected features and the local-first raw-data boundary.
 
 ## Initial portfolio content baseline — historical

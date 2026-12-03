@@ -2,6 +2,13 @@
 
 > This roadmap applies only to Traelyx's representation on the portfolio, never to Traelyx development.
 
+## Portfolio handoff — 2026-12-03
+
+- Portfolio pre-refresh baseline: `2898110`; M5/M6.8 showcase display from `f5c68f9` (2026-10-07 refresh).
+- Portfolio refresh source: pending — this handoff is written before the push; the real commit hash is recorded in `STATUS.md` after the push.
+- Pinned public Traelyx evidence: `7d236b35577247858bf7d1cb6c4cc69bdb5655b5` (re-verified 2026-12-03; unchanged from the 2026-12-02 data sync).
+- The portfolio now represents M8 in progress (M8.1–M8.7 complete, M8.8 awaiting authorization) with M0–M7 complete and M6.8 Guardian acceptance still open. The change is text-only inside the existing showcase components and their test; no CSS, layout, or component structure changed.
+
 ## Portfolio handoff — 2026-10-07
 
 - Portfolio pre-refresh baseline: `917ca3b`; historical M3.7 display: `3cde4fc`.
@@ -13,13 +20,12 @@
 
 ## Current portfolio continuation
 
-Local validation is complete: typecheck/build, 73 unit tests, 39 Playwright passes plus one expected
-skip, responsive production-preview QA, 200-percent text, keyboard/reduced-motion, and blog isolation.
-
-No implementation or live-verification task remains for this refresh. The portfolio's new source,
-hero/schematic/dialog/architecture/terminal, metadata/sitemap, and blog regressions were observed live.
-This workstream returns to maintenance. Preserve the pinned public boundary until the user authorizes
-another portfolio update; future refreshes use the evidence-first sequence below.
+The M8 showcase refresh (2026-12-03) is the current continuation: the portfolio's Traelyx visuals now
+read M8 in progress with M0–M7 complete and M6.8 Guardian acceptance still open, matching the
+2026-12-02 data sync. Local validation for this refresh passed (lint, 79 unit/component tests,
+production build); live verification follows the push. This workstream returns to maintenance once the
+live check lands. Preserve the pinned public boundary until the user authorizes another portfolio
+update; future refreshes use the evidence-first sequence below.
 
 ## Future portfolio refresh
 

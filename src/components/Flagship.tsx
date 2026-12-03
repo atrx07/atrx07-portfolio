@@ -100,9 +100,9 @@ export function Flagship({ mode }: { mode: VisitorMode }) {
           <div className="flagship-visual flagship-visual--traelyx flagship-motion">
             <ProjectVisual project={traelyx} />
             <div className="flagship-overlay">
-              <span>M0–M5 / complete</span>
-              <span>M6.1–M6.7 / complete</span>
-              <span>M6.8 / in progress</span>
+              <span>M0–M7 / complete</span>
+              <span>M8.1–M8.7 / complete</span>
+              <span>M8.8 / awaiting authorization</span>
             </div>
           </div>
 
@@ -147,7 +147,7 @@ export function Flagship({ mode }: { mode: VisitorMode }) {
                 <div key={traelyx.technologies[index]}>
                   <Icon size={20} aria-hidden="true" />
                   <span>{index === 0 ? "Local experience" : "Optional connection"}</span>
-                  <strong>{index === 0 ? "M0–M5 complete" : "M6.1–M6.7 complete"}</strong>
+                  <strong>{index === 0 ? "M0–M7 complete" : "M6.1–M6.7 complete"}</strong>
                 </div>
               ))}
             </article>

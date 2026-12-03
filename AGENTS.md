@@ -131,7 +131,7 @@ data ownership, explainable evidence, confidence, and integrity.
 - optional Supabase / PostgreSQL account and consented connected layer
 - Firebase / FCM for the partial Guardian-alert delivery path
 
-**Available now / public snapshot `9508af2`, checked 2026-10-07**
+**Available now / public snapshot `7d236b3`, checked 2026-12-02**
 
 - M0-M2 complete: accountless application foundation, real native GNSS/dual-IMU recording, bounded
   compressed/checksummed chunks, recovery, Drift finalization, explicit private export, and accepted
@@ -156,6 +156,11 @@ data ownership, explainable evidence, confidence, and integrity.
 - M6.8 partial: controlled synthetic first-phone background and cold-process FCM receipt, generic notice,
   and tap routing pass. Further receiver, recorder, and two-phone gates remain; hosted delivery is disabled
   after the controlled checks. Do not present M6 as wholly complete.
+- M7 engineering wrap-up complete 2026-11-17; M8 hardening active with M8.1–M8.7 complete (bounded device
+  matrices and process recovery, qualified recorder/replay/DB/APK baseline, privacy/security audit, database
+  upgrade rehearsal, failure-UX pass, key custody, signed APK build — each passing source CI). M8.8 awaits
+  authorization; main distribution stays held. M6.8 remains incomplete: Guardian acceptance and
+  physical/vehicle gates still open.
 
 **Honesty boundary**
 
@@ -167,8 +172,7 @@ separate from finalization. Governed personal-baseline persistence and native re
 remain unavailable; offline route rendering does not imply online basemaps or downloaded regions.
 Guardian's synthetic first-phone checks do not prove real-contact alerts, recorder integration,
 two-phone behavior, crash detection, or emergency reliability. Sync, rankings, and Guardian permissions
-have separate consent boundaries; no raw-route auto-upload. ML, model-backed commentary, and public
-release remain future M7/M8 work. Preserve implemented/planned distinctions from the pinned public source.
+have separate consent boundaries; no raw-route auto-upload. ML and model-backed commentary remain experimental M7 work; public-release hardening is M8 work in progress, with distribution held. Preserve implemented/planned distinctions from the pinned public source.
 
 ### NeuraLoc-Core — local AI engineering case study
 
