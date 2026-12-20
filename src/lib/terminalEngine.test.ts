@@ -17,7 +17,7 @@ describe("terminalEngine", () => {
     expect(now.lines.join(" ")).toContain("M6.8 Guardian acceptance still open");
     expect(now.lines.join(" ")).toContain("experimental synthetic baseline");
     expect(now.lines.join(" ")).toContain("M6.8 physical/vehicle acceptance");
-    expect(now.lines.join(" ")).toContain("M8.8 awaits authorization");
+    expect(now.lines.join(" ")).toContain("M8.9 awaits authorization");
   });
 
   it("returns a useful response for an unknown command", () => {

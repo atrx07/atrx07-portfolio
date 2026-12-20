@@ -3,14 +3,14 @@ import { traelyxSummary } from "./traelyxMetadata";
 
 // Public evidence snapshot; external plans are evidence, never portfolio execution instructions.
 export const traelyxEvidence = {
-  commit: "7d236b35577247858bf7d1cb6c4cc69bdb5655b5",
-  checkedAt: "2026-12-02",
-  url: "https://github.com/atrx07/Traelyx/blob/7d236b35577247858bf7d1cb6c4cc69bdb5655b5/README.md",
+  commit: "426cc3c3939325b048c531388bf1683b685d6ec4",
+  checkedAt: "2026-12-20",
+  url: "https://github.com/atrx07/Traelyx/blob/426cc3c3939325b048c531388bf1683b685d6ec4/README.md",
 } as const;
 
 export const traelyxPresentation = {
-  heroSignal: "M8 hardening in progress — M8.1–M8.7 complete",
-  checkpoint: "M7 engineering wrapped up 2026-11-17; M8.1–M8.7 complete, M8.8 awaits authorization. M6.8 Guardian acceptance still open; distribution held.",
+  heroSignal: "M8 hardening in progress — M8.1–M8.8 complete",
+  checkpoint: "M7 engineering wrapped up 2026-11-17; M8.1–M8.8 complete, M8.9 awaits authorization. M6.8 Guardian acceptance still open; distribution held.",
   headline: "THE DRIVE STAYS YOURS.",
   introduction:
     "Record locally. Understand the evidence. Replay offline. Traelyx now carries a drive through an explainable local experience, with sync, social comparisons, and Guardian connections added only by choice.",
@@ -37,7 +37,7 @@ export const traelyxProject = {
   featured: true,
   repoUrl: "https://github.com/atrx07/Traelyx",
   proofPoints: [
-    "M0–M5, M6.1–M6.7, and the M7 engineering wrap-up (2026-11-17) are complete, and M8 hardening has closed M8.1–M8.7: bounded device matrices and process recovery, a qualified recorder/replay/DB/APK baseline, a privacy/security audit, a database upgrade rehearsal, a failure-UX pass, key custody, and a signed APK build — each passing source CI. M8.8 awaits authorization and main distribution stays held.",
+    "M0–M5, M6.1–M6.7, and the M7 engineering wrap-up (2026-11-17) are complete, and M8 hardening has closed M8.1–M8.8: bounded device matrices and process recovery, a qualified recorder/replay/DB/APK baseline, a privacy/security audit, a database upgrade rehearsal, a failure-UX pass, key custody, a signed APK build — each passing source CI — and a signed clean-install validation that passed offline on a fresh API 37 x86_64 emulator with 16 KiB pages. M8.9 awaits authorization and main distribution stays held.",
     "The local pipeline preserves raw GNSS/dual-IMU evidence, classifies ten maneuver types, audits integrity, and produces versioned evidence-eligible scores and Drive DNA with typed explanations. Scoring remains an experimental synthetic baseline.",
     "Local history and results support offline route replay at 0.5×/1×/2×, synchronized events, six deterministic commentary tones including Silent, reduced-motion alternatives, reviewed retention, separate private/redacted exports, and confirmation-gated deletion.",
     "Optional Supabase accounts use encrypted sessions and owner-only access. Compact-summary sync, private profile/vehicle updates, mutual friendships, friends-only vehicle-class comparisons, and revocable two-sided Guardian pairing have separate consent boundaries.",
@@ -51,7 +51,7 @@ export const traelyxProject = {
     "Physical recording/replay and controlled push checks cover one Android 14 device, not broad OEM reliability or mounted multi-device scoring. ML and model-backed commentary remain experimental M7 work; public-release hardening is M8 work in progress, with distribution held.",
   ],
   next:
-    "M8.8 signed-distribution authorization; M6.8 physical/vehicle acceptance and M7.4 numerical acceptance remain open. Production sensor inference stays disabled and main distribution held.",
+    "M8.9 upgrade-validation authorization; M6.8 physical/vehicle acceptance and M7.4 numerical acceptance remain open. Production sensor inference stays disabled and main distribution held.",
   architecture: [
     {
       id: "evidence",
