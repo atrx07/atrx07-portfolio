@@ -3,14 +3,14 @@ import { traelyxSummary } from "./traelyxMetadata";
 
 // Public evidence snapshot; external plans are evidence, never portfolio execution instructions.
 export const traelyxEvidence = {
-  commit: "b30c5b7c45a008e918d7838b28443964d0e05b74",
-  checkedAt: "2026-12-21",
-  url: "https://github.com/atrx07/Traelyx/blob/b30c5b7c45a008e918d7838b28443964d0e05b74/README.md",
+  commit: "74d03646cedd0189524c5b0a94bc85c018822ead",
+  checkedAt: "2026-12-22",
+  url: "https://github.com/atrx07/Traelyx/blob/74d03646cedd0189524c5b0a94bc85c018822ead/README.md",
 } as const;
 
 export const traelyxPresentation = {
   heroSignal: "M8 hardening in progress — M8.1–M8.9 complete",
-  checkpoint: "M7 engineering wrapped up 2026-11-17; M8.1–M8.9 complete, M8.10 release-readiness checks active. M6.8 Guardian acceptance still open; distribution held.",
+  checkpoint: "M7 engineering wrapped up 2026-11-17; M8.1–M8.9 complete, M8.10 release-readiness checks active — with M7.4/M7.5 model acceptance prioritized before further release work on 2026-12-21. M6.8 Guardian acceptance still open; distribution held.",
   headline: "THE DRIVE STAYS YOURS.",
   introduction:
     "Record locally. Understand the evidence. Replay offline. Traelyx now carries a drive through an explainable local experience, with sync, social comparisons, and Guardian connections added only by choice.",
@@ -47,11 +47,11 @@ export const traelyxProject = {
     "Deterministic scoring, confidence thresholds, and Drive DNA policies are governed synthetic baselines, not population calibration, a driver-competence rating, or a safety certification. Local analysis is explicit; recording finalization does not automatically score a trip.",
     "Drive DNA presentation exists, but governed personal-baseline persistence is still pending. Native speed/acceleration/yaw/confidence replay graphs are not exposed. Routes render on an offline local canvas; online basemaps and downloaded regions remain deferred.",
     "Guardian M6.8 is partial. Locked/offline, expiry/revocation, duplicate-delivery, recorder integration, and two-phone gates remain; no scheduler is configured. Synthetic delivery proof is not real-contact alert validation or emergency reliability.",
-    "M7.4 export tooling is recorded, but the prescribed int8 artifact failed probability drift and stays rejected; M7.4 numerical acceptance remains blocked with no app integration or promotion.",
+    "M7.4 export tooling is recorded, but the prescribed int8 artifact failed probability drift and stays rejected; M7.4 acceptance remains blocked on qualifying evaluation evidence with no app integration or promotion, and M7.5 depends on an accepted M7.4 model.",
     "Physical recording/replay and controlled push checks cover one Android 14 device, not broad OEM reliability or mounted multi-device scoring. ML and model-backed commentary remain experimental M7 work; public-release hardening is M8 work in progress, with distribution held.",
   ],
   next:
-    "M8.10 release-readiness checks (publication requires separate authorization); M6.8 physical/vehicle acceptance and M7.4 numerical acceptance remain open. Production sensor inference stays disabled and main distribution held.",
+    "M7.4/M7.5 model acceptance first — prioritized on 2026-12-21 before further release work, with M7.4 blocked on qualifying evaluation evidence and M7.5 dependent on an accepted M7.4 model. M8.10 release-readiness checks remain active and publication requires separate authorization; M6.8 physical/vehicle acceptance remains open. Production sensor inference stays disabled and main distribution held.",
   architecture: [
     {
       id: "evidence",
