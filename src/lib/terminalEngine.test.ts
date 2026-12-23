@@ -30,7 +30,7 @@ describe("terminalEngine", () => {
   it("finds the active Sable project while keeping Traelyx current", () => {
     const result = executeTerminalCommand("project sable");
     expect(result.lines[0]).toBe("Sable-AI // ACTIVE");
-    expect(result.lines.join(" ")).toContain("hosted Groq inference");
+    expect(result.lines.join(" ")).toContain("hosted Groq or Google Vertex AI inference");
     expect(result.lines.join(" ")).toContain("https://github.com/atrx07/Sable-AI");
     expect(result.action).toBeUndefined();
     expect(completeTerminalCommand("project sab")).toBe("project sable");

@@ -21,9 +21,9 @@ export const projects: Project[] = [
     name: "NeuraLoc-Core",
     tagline: "A dependable control center for local AI.",
     summary:
-      "Privacy-first Windows software for discovering, managing, and running GGUF models through verified native inference engines.",
+      "Privacy-first Windows software for discovering, managing, and running GGUF models through verified native inference engines, with a local image-checkpoint library beside the chat runtime.",
     categories: ["Local AI"],
-    technologies: ["React", "TypeScript", "Tauri 2", "Rust", "SQLite", "llama.cpp", "GGUF"],
+    technologies: ["React", "TypeScript", "Tauri 2", "Rust", "SQLite", "llama.cpp", "GGUF", "stable-diffusion.cpp", "safetensors"],
     status: "active",
     featured: true,
     repoUrl: "https://github.com/atrx07/NeuraLoc-Core",
@@ -32,12 +32,14 @@ export const projects: Project[] = [
       "Exact model-tokenized rolling context admission with bounded streaming chat.",
       "Durable SQLite history, branches, retries, versioned prompts, and provenance-preserving export.",
       "Real Qwen3 4B GGUF load, count, stream, cancel, and stop test passed locally.",
+      "Signed offline model catalog with resumable, checksum-verified downloads; a live Qwen3 0.6B pause, resume, and installation test passed on 2026-12-22.",
+      "Image library indexes local SD 1.x and SDXL safetensors checkpoints in place, and the pinned stable-diffusion.cpp CPU runtime can be installed and verified — generation is not enabled yet.",
     ],
     constraints: [
       "CPU-route memory estimates remain conservative rather than promising unsupported performance.",
-      "Downloads, multi-backend fit recommendations, and release packaging remain in progress.",
+      "Native download UI acceptance, remote catalog refresh, multi-backend fit recommendations, and release packaging remain ahead; checkpoint header checks and runtime verification do not prove a checkpoint will fit or generate.",
     ],
-    next: "Model discovery and downloads, hardware-aware multi-backend recommendations, and release-ready Windows packaging.",
+    next: "Native download UI acceptance, hardware-aware multi-backend recommendations, image generation on the verified runtime, and release-ready Windows packaging.",
     architecture: [
       {
         id: "react",

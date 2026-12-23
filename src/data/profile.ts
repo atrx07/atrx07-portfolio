@@ -39,7 +39,7 @@ export const siteMetadata = {
   canonicalUrl: "https://atrx07.pages.dev/",
   socialImagePath: "/atrx-wide.jpg",
   socialImageAlt: "ATRX artwork for Arppith Andrews, engineering student and AI automation builder",
-  lastModified: "2026-12-22",
+  lastModified: "2026-12-23",
 } as const;
 
 export const fieldNotesMetadata = {
@@ -119,6 +119,12 @@ export const experiments: Experiment[] = [
     detail: "API behaviour toolkit — invariant checks for idempotency, pagination, error shape, auth matrix, rate limits and webhooks; stdlib-only Python, v0.4.2.",
     kind: "public repository",
     url: "https://github.com/atrx07/apiverdict",
+  },
+  {
+    name: "NS-MAF",
+    detail: "Research prototype for LLM-constrained reinforcement learning in cyber defence: deterministic Boolean action masks over PPO baselines in CybORG and Stable-Baselines3, with simulated LLM constraint generation; live LLM endpoint integration is next.",
+    kind: "public repository",
+    url: "https://github.com/atrx07/NS-MAF",
   },
   {
     name: "Prompt & agent tooling",

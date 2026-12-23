@@ -67,7 +67,7 @@ describe("Sable's portfolio explanation", () => {
     expect(context).toHaveAttribute("aria-expanded", "false");
     fireEvent.click(context);
     expect(context).toHaveAttribute("aria-expanded", "true");
-    expect(screen.getByText(/Selected context is sent to hosted Groq inference/)).toBeInTheDocument();
+    expect(screen.getByText(/Selected context is sent to hosted Groq or Google Vertex AI inference/)).toBeInTheDocument();
     const checkStep = container.querySelectorAll('[data-slot="agent-step"]')[3];
     expect(checkStep).toHaveAttribute("data-status", "success");
     fireEvent.click(screen.getByRole("button", { name: "Tool missing" }));
