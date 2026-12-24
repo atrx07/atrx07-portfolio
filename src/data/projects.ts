@@ -21,7 +21,7 @@ export const projects: Project[] = [
     name: "NeuraLoc-Core",
     tagline: "A dependable control center for local AI.",
     summary:
-      "Privacy-first Windows software for discovering, managing, and running GGUF models through verified native inference engines, with a local image-checkpoint library beside the chat runtime.",
+      "Privacy-first Windows software for discovering, managing, and running GGUF models through verified native inference engines, with experimental local CPU text-to-image generation beside the chat runtime.",
     categories: ["Local AI"],
     technologies: ["React", "TypeScript", "Tauri 2", "Rust", "SQLite", "llama.cpp", "GGUF", "stable-diffusion.cpp", "safetensors"],
     status: "active",
@@ -33,13 +33,13 @@ export const projects: Project[] = [
       "Durable SQLite history, branches, retries, versioned prompts, and provenance-preserving export.",
       "Real Qwen3 4B GGUF load, count, stream, cancel, and stop test passed locally.",
       "Signed offline model catalog with resumable, checksum-verified downloads; a live Qwen3 0.6B pause, resume, and installation test passed on 2026-12-22.",
-      "Image library indexes local SD 1.x and SDXL safetensors checkpoints in place, and the pinned stable-diffusion.cpp CPU runtime can be installed and verified — generation is not enabled yet.",
+      "Image library indexes local SD 1.x and SDXL safetensors checkpoints in place; on the verified stable-diffusion.cpp CPU runtime, validated requests with live memory-fit estimates now run as cancellable one-at-a-time jobs that publish checked PNGs (2026-12-23).",
     ],
     constraints: [
       "CPU-route memory estimates remain conservative rather than promising unsupported performance.",
-      "Native download UI acceptance, remote catalog refresh, multi-backend fit recommendations, and release packaging remain ahead; checkpoint header checks and runtime verification do not prove a checkpoint will fit or generate.",
+      "Native download UI acceptance, remote catalog refresh, multi-backend fit recommendations, and release packaging remain ahead. Image generation is experimental and CPU-only: fixture and simulated flows pass, but a real SD checkpoint run is still pending, and header checks do not prove a checkpoint will fit.",
     ],
-    next: "Native download UI acceptance, hardware-aware multi-backend recommendations, image generation on the verified runtime, and release-ready Windows packaging.",
+    next: "Native download UI acceptance, hardware-aware multi-backend recommendations, a real-checkpoint image run with gallery browsing, and release-ready Windows packaging.",
     architecture: [
       {
         id: "react",
