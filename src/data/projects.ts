@@ -33,13 +33,13 @@ export const projects: Project[] = [
       "Durable SQLite history, branches, retries, versioned prompts, and provenance-preserving export.",
       "Real Qwen3 4B GGUF load, count, stream, cancel, and stop test passed locally.",
       "Signed offline model catalog with resumable, checksum-verified downloads; a live Qwen3 0.6B pause, resume, and installation test passed on 2026-12-22.",
-      "Image library indexes local SD 1.x and SDXL safetensors checkpoints in place; on the verified stable-diffusion.cpp CPU runtime, validated requests with live memory-fit estimates now run as cancellable one-at-a-time jobs that publish checked PNGs (2026-12-23).",
+      "Image library indexes local SD 1.x and SDXL safetensors checkpoints in place; on the verified stable-diffusion.cpp CPU runtime, validated requests with live memory-fit estimates now run as cancellable one-at-a-time jobs that publish checked PNGs (2026-12-23). A Gallery browses saved images with their generation settings for reuse, and Image Studio and Gallery compare estimated RAM against the image process's peak working set (2026-12-24).",
     ],
     constraints: [
       "CPU-route memory estimates remain conservative rather than promising unsupported performance.",
       "Native download UI acceptance, remote catalog refresh, multi-backend fit recommendations, and release packaging remain ahead. Image generation is experimental and CPU-only: fixture and simulated flows pass, but a real SD checkpoint run is still pending, and header checks do not prove a checkpoint will fit.",
     ],
-    next: "Native download UI acceptance, hardware-aware multi-backend recommendations, a real-checkpoint image run with gallery browsing, and release-ready Windows packaging.",
+    next: "Native download UI acceptance, hardware-aware multi-backend recommendations, a real-checkpoint image run, and release-ready Windows packaging.",
     architecture: [
       {
         id: "react",
